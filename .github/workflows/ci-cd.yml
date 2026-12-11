@@ -1,4 +1,4 @@
-cat << 'EOF' > .github/workflows/ci-cd.yml
+
 name: CI/CD Pipeline
 
 on:
@@ -29,4 +29,3 @@ jobs:
     steps:
       - name: Deploy step
         run: echo "Deploying application..."
-EOF
